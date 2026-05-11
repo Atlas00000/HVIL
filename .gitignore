@@ -1,0 +1,8 @@
+# Build / local
+*.ex5
+*.log
+*.obj
+
+# IDE
+.cursor/
+.vscode/
